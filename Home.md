@@ -9,5 +9,5 @@
 * [Configurations](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Configurations) - Here is what you would get after installing the plugin.
 
 ## Support
-* [Discord](https://discord.com/invite/Y99qmZRVe6)- Join my Discord server and open a ticket if you have any questions regarding this plugin.
+* [Discord](https://discord.com/invite/Y99qmZRVe6) - Join my Discord server and open a ticket if you have any questions regarding this plugin.
 
