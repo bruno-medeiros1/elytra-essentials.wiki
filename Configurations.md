@@ -1,0 +1,1 @@
+Here is what you would get after installing the plugin.
