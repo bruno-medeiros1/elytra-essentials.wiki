@@ -3,8 +3,3 @@
 * [Permissions](Permissions)
 * [Placeholders](Placeholders)
 * [ArmoredElytra](ArmoredElytra)
-* [Configurations](Configurations)
-    * [config.yml](config.yml)
-    * [messages.yml](messages.yml)
-    * [shop.yml](shop.yml)
-    * [achievements.yml](achievements.yml)
