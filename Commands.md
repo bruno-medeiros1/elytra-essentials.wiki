@@ -17,6 +17,7 @@
 
 /ee stats: "Allows to view personal flight and plugin-related statistics."
 /ee stats <player>: "Allows to view other players' flight and plugin-related statistics."
+/ee stats reset <player>: "Allows to reset other players' flight and plugin-related statistics."
 /ee top: "Allows players to browse through all leaderboards more easily."
 /ee top <distance, time, longest>: "Fetches top 5 players for the selected category."
 
