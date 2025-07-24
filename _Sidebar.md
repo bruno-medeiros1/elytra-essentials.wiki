@@ -3,3 +3,4 @@
 * [Permissions](Permissions)
 * [Placeholders](Placeholders)
 * [ArmoredElytra](ArmoredElytra)
+* [Showcase](Showcase)
