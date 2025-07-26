@@ -26,4 +26,8 @@
 /ee armor repair: "Allows to repair the armor plating of an armored elytra."
 
 /ee importdb <backup_filename> --confirm: "Restores a SQLite database backup."
+
+/ee tandem invite <player>: "Allows you to invite a player to be your passenger."
+/ee tandem accept: "Accept a tandem flight request."
+/ee tandem leave: "Dismounts you from the current tandem flight"
 ```
