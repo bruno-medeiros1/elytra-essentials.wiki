@@ -1,11 +1,12 @@
 ## Commands
-This page provides a detailed reference for all commands available in ElytraEssentials. The base command is /ee.
+This page provides a detailed reference for all commands available in ElytraEssentials. The base command is `/ee`.
 
-- [General Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#general-commands)
-- [GUI Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#gui-commands)
-- [Statistics & Leaderboards Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#statistics--leaderboards)
-- [Armored Elytra Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#armored-elytra-commands)
-- [Tandem Flight Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#tandem-flight-commands)
+* [General Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#general-commands)
+* [GUI Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#gui-commands)
+* [Statistics & Leaderboards Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#statistics--leaderboards)
+* [Armored Elytra Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#armored-elytra-commands)
+* [Tandem Flight Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#tandem-flight-commands)
+* [Database Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#database-commands)
 
 ***
 
