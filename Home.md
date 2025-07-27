@@ -7,6 +7,10 @@
 * [API For Developers](https://github.com/bruno-medeiros1/elytra-essentials/wiki/API-For-Developers) - A guide on how to use ElytraEssentials API
 * [Showcase](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Showcase) - See the plugin in action
 
+
+***
+
+
 ## Support
 * [Discord](https://discord.com/invite/Y99qmZRVe6) - Join my Discord server and open a ticket if you have any questions regarding this plugin.
 
