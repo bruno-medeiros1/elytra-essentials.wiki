@@ -1,6 +1,11 @@
 ## Commands
 This page provides a detailed reference for all commands available in ElytraEssentials. The base command is /ee.
 
+- [General Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#general-commands)
+- [GUI Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#gui-commands)
+- [Statistics & Leaderboards Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#statistics--leaderboards)
+- [Armored Elytra Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#armored-elytra-commands)
+- [Tandem Flight Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#tandem-flight-commands)
 
 ***
 
@@ -116,7 +121,7 @@ Example:
 ***
 
 
-### Statistics & Leaderboards
+### Statistics & Leaderboards Commands
 `/ee stats [player]`
 
 Description: Displays a detailed breakdown of your own or another player's flight statistics.
@@ -166,14 +171,14 @@ Example:
 `/ee armor`
 
 Description: Shows the status and remaining durability of the armor plating on your currently equipped Armored Elytra.
-
-Permission: `elytraessentials.command.armor`
+- Permission: `elytraessentials.command.armor`
+- Default: All players
 
 `/ee armor repair`
 
 Description: Repairs the armor plating of your equipped Armored Elytra, costing money and/or experience levels as defined in the config.
-
-Permission: `elytraessentials.command.repair`
+- Permission: `elytraessentials.command.repair`
+- Default: All players
 
 
 ***
@@ -183,11 +188,10 @@ Permission: `elytraessentials.command.repair`
 `/ee tandem invite <player>`
 
 Description: Invites another player to be your passenger for a tandem flight.
-
-Permission: `elytraessentials.command.tandem.invite`
-
-Argument(s):
-- `<player>`: The name of the player to invite.
+- Permission: `elytraessentials.command.tandem.invite`
+- Default: All players
+- Argument(s):
+  - `<player>`: The name of the player to invite.
 
 Example:
 ```
@@ -197,14 +201,14 @@ Example:
 `/ee tandem accept`
 
 Description: Accepts a pending tandem flight invitation.
-
-Permission: `elytraessentials.command.tandem.accept`
+- Permission: `elytraessentials.command.tandem.accept`
+- Default: All players
 
 `/ee tandem leave`
 
 Description: Dismounts you from the current tandem flight if you are a passenger.
-
-Permission: `elytraessentials.command.tandem.leave`
+- Permission: `elytraessentials.command.tandem.leave`
+- Default: All players
 
 
 ***
@@ -214,18 +218,17 @@ Effects Commands
 /ee effects clear
 
 Description: Deactivates your currently selected cosmetic particle trail.
-
-Permission: `elytraessentials.command.effects.clear`
+- Permission: `elytraessentials.command.effects.clear`
+- Default: All players
 
 `/ee effects give <player> <effect>`
 
 Description: Gives a player permanent access to a specific cosmetic effect.
-
-Permission: `elytraessentials.command.effects.give`
-
-Argument(s):
-- `<player>`: The name of the target player.
-- `<effect>`: The key of the effect to give (e.g., `ARCANE_TRAIL`).
+- Permission: `elytraessentials.command.effects.give`
+- Default: OP only
+- Argument(s):
+  - `<player>`: The name of the target player.
+  - `<effect>`: The key of the effect to give (e.g., `ARCANE_TRAIL`).
 
 Example:
 ```
@@ -235,12 +238,11 @@ Example:
 `/ee effects remove <player> <effect>`
 
 Description: Removes a cosmetic effect from a player.
-
-Permission:  `elytraessentials.command.effects.remove`
-
-Argument(s):
-- `<player>`: The name of the target player.
-- `<effect>`: The key of the effect to remove.
+- Permission:  `elytraessentials.command.effects.remove`
+- Default: OP only
+- Argument(s):
+  - `<player>`: The name of the target player.
+  - `<effect>`: The key of the effect to remove.
 
 Example:
 ```
@@ -250,11 +252,10 @@ Example:
 `/ee effects list <player>`
 
 Description: Lists all the cosmetic effects a player has access to.
-
-Permission: `elytraessentials.command.effects.list`
-
-Argument(s):
-- `<player>`: The name of the target player.
+- Permission: `elytraessentials.command.effects.list`
+- Default: OP only
+- Argument(s):
+  - `<player>`: The name of the target player.
 
 Example:
 ```
@@ -262,15 +263,19 @@ Example:
 ```
 
 
+***
+
+
+### Database Commands
+
 `/ee importdb <backup_filename> --confirm`
 
 Description: Restores the SQLite database from a backup file. This is a destructive operation that kicks all players.
-
-Permission: `elytraessentials.command.importdb`
-
-Argument(s):
-- `<backup_filename>`: The name of the backup file (use tab-complete).
-- `--confirm`: A required flag to confirm the action.
+- Permission: `elytraessentials.command.importdb`
+- Default: OP only
+- Argument(s):
+  - `<backup_filename>`: The name of the backup file (use tab-complete).
+  - `--confirm`: A required flag to confirm the action.
 
 Example:
 ```
