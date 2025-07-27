@@ -8,6 +8,7 @@ This page provides a detailed reference for all commands available in ElytraEsse
 * [Tandem Flight Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#tandem-flight-commands)
 * [Database Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#database-commands)
 
+
 ***
 
 
