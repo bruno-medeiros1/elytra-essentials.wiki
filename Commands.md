@@ -1,4 +1,3 @@
-## Commands
 This page provides a detailed reference for all commands available in ElytraEssentials. The base command is `/ee`.
 
 * [General Commands](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Commands#general-commands)
