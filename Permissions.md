@@ -1,5 +1,16 @@
 This page provides a detailed reference for all permissions available in ElytraEssentials.
 
+### Index
+- [Master Permissions](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Permissions#master-permissions)
+- [Command Permissions](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Permissions#command-permissions)
+- [Bypass Permissions](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Permissions#bypass-permissions)
+- [Feature Permissions](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Permissions#feature-permissions)
+- [Cosmetic Effect Permissions](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Permissions#cosmetic-effect-permissions)
+
+
+***
+
+
 ## Master Permissions
 These are wildcard permissions that grant access to broad categories of features.
 
