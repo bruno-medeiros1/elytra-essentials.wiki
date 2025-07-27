@@ -1,9 +1,12 @@
 ElytraEssentials provides a set of placeholders through PlaceholderAPI that allow you to display player statistics on scoreboards, in chat, or in any other plugin that supports PAPI.
 
 ### Index
-- [Flight Time Placeholders](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Permissions#cosmetic-effect-permissions)
--
--
+- [Flight Time Placeholders](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#flight-time-placeholders)
+- [Statistics Placeholders](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#statistics-placeholders)
+
+
+***
+
 
 ## Flight Time Placeholders
 `%elytraessentials_flight_time%`
