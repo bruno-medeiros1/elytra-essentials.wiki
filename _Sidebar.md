@@ -3,4 +3,5 @@
 * [Permissions](Permissions)
 * [Placeholders](Placeholders)
 * [ArmoredElytra](ArmoredElytra)
+* [API Usage](API Usage)
 * [Showcase](Showcase)
