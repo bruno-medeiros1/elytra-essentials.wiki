@@ -3,6 +3,6 @@
 * [Permissions](Permissions)
 * [Placeholders](Placeholders)
 * [ArmoredElytra](ArmoredElytra)
-  * [Upgrade System](UpgradeSystem)
+  * [Upgrade System](Upgrade-System)
 * [API For Developers](API-For-Developers)
 * [Showcase](Showcase)
